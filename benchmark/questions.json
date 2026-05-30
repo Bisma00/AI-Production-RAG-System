@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What are office timings?",
+    "expected_answer": "9:00 AM to 5:00 PM"
+  },
+
+  {
+    "question": "How many annual leaves are allowed?",
+    "expected_answer": "20 annual paid leaves"
+  },
+
+  {
+    "question": "Is remote work allowed?",
+    "expected_answer": "Remote work is allowed"
+  },
+
+  {
+    "question": "What authentication is mandatory?",
+    "expected_answer": "Two-factor authentication"
+  },
+
+  {
+    "question": "Which cloud platform is used?",
+    "expected_answer": "AWS"
+  }
+]

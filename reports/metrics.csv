@@ -1,0 +1,4 @@
+query,model,latency
+What are office timings?,openai/gpt-3.5-turbo,3.6093
+How many annual leaves are allowed?,openai/gpt-3.5-turbo,1.6118
+Which cloud platform is used?,openai/gpt-3.5-turbo,1.6323
