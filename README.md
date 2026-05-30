@@ -159,7 +159,7 @@ AI-Production-RAG-System/
 ├── benchmark/
 │
 ├── data/
-│   ├── raw_docs/
+│   ├── documents/
 │   └── vector_store/
 │
 ├── frontend/
